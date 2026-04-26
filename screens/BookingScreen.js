@@ -8,7 +8,7 @@ export default function BookingScreen({ route, navigation }) {
   const [phone, setPhone] = useState("");
 
   return (
-    // Yeha form banate hai  booking ka 
+    // Yeha form banate hai  booking ka
     <View style={{ flex: 1, padding: 20 }}>
       <Text>Booking: {service.name}</Text>
 
@@ -28,7 +28,9 @@ export default function BookingScreen({ route, navigation }) {
 
       <Button
         title="Confirm"
-        onPress={() => navigation.navigate("Confirmation", { service, name })}
+        onPress={() =>
+          navigation.navigate("Confirmation", { service, name, phone })
+        }
       />
     </View>
   );
